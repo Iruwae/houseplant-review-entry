@@ -1,3 +1,4 @@
+"""Writes Your Houseplant's One-Line Review of You entry (u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277) to /output/entry.txt."""
 import os
 
 ENTRY = """Performance review: waters me like he is apologizing, moves me for 'better light' every week, then acts surprised when I drop a leaf. Two stars. Would not photosynthesize here again."""
